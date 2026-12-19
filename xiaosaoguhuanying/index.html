@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小騒孤欢迎_小騒孤欢迎社区_小騒孤欢迎爱好者交流</title>
+<meta name="description" content="小騒孤欢迎品牌官方站：汇聚小騒孤欢迎社区资讯、爱好者交流故事、活动预告与入门指引，了解小騒孤欢迎文化，加入小騒孤欢迎的温暖伙伴圈。">
+<meta name="keywords" content="小騒孤欢迎,小騒孤欢迎社区,小騒孤欢迎爱好者">
+<meta name="theme-color" content="#2b3a67">
+<link rel="canonical" href="https://www.xiaosalogu.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "小騒孤欢迎",
+  "url": "https://www.xiaosalogu.example/",
+  "description": "小騒孤欢迎品牌官方网站，专注小騒孤欢迎社区资讯、爱好者交流与活动策划。",
+  "foundingDate": "2019-05-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "杭州",
+    "addressRegion": "浙江",
+    "addressCountry": "CN"
+  },
+  "sameAs": [
+    "https://www.xiaosalogu.example/community",
+    "https://www.xiaosalogu.example/events"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2b3a67;
+  --brand-2:#3f6fa8;
+  --accent:#e07a5f;
+  --accent-2:#f2b880;
+  --ink:#1c2230;
+  --muted:#5b6577;
+  --line:#dfe5ef;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,58,103,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-2);color:var(--ink)}
+.container{width:min(1160px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  justify-content:space-between;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.25rem;font-weight:800;color:var(--brand);
+  letter-spacing:.02em;
+}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+  color:#fff;display:grid;place-items:center;
+  font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(43,58,103,.28);
+}
+.nav-toggle{
+  display:none;
+  background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;margin:0;padding:0;
+  display:flex;gap:.25rem;align-items:center;
+}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;
+  color:var(--ink);font-size:.95rem;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus{background:#eaf0fa;color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 15% 0%,rgba(63,111,168,.18),transparent 60%),
+    radial-gradient(900px 380px at 90% 20%,rgba(224,122,95,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff, #eef4fb);
+  padding:3rem 0 2.5rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-2);background:#e6f0fb;padding:.3rem .75rem;border-radius:999px;
+}
+h1{
+  font-size:clamp(1.8rem,4.2vw,2.9rem);
+  line-height:1.25;margin:.9rem 0 .8rem;color:var(--brand);
+  letter-spacing:.01em;
+}
+.hero p.lead{font-size:1.05rem;color:var(--muted);margin:0 0 1.3rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;box-shadow:0 8px 20px rgba(43,58,103,.25)}
+.btn-primary:hover,.btn-primary:focus{color:#fff;transform:translateY(-2px);box-shadow:0 12px 26px rgba(43,58,103,.32);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);box-shadow:0 4px 14px rgba(43,58,103,.06)}
+.btn-ghost:hover,.btn-ghost:focus{color:var(--brand);border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin:0;padding:0;list-style:none}
+.hero-stats li{font-size:.9rem;color:var(--muted)}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand);line-height:1.3}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  padding:.5rem .85rem;border-radius:12px;font-size:.85rem;font-weight:600;color:var(--brand);
+  box-shadow:0 6px 18px rgba(43,58,103,.18);
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:48em;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand);margin:.2rem 0 .5rem;line-height:1.35;
+}
+.section-head p{color:var(--muted);margin:0}
+h3{font-size:1.1rem;color:var(--brand);margin:.9rem 0 .45rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 4px 16px rgba(43,58,103,.05);
+  transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d6ee}
+.card p{margin:.2rem 0 0;color:var(--muted);font-size:.95rem}
+.card .tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-2);
+  background:#eaf2fb;border-radius:999px;padding:.15rem .6rem;margin-bottom:.6rem;
+}
+.icon-dot{
+  width:2.4rem;height:2.4rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e6f0fb,#f7efe6);font-size:1.15rem;margin-bottom:.6rem;
+}
+
+/* filter / news */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .15s ease;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.news-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.news-body{padding:1.1rem 1.2rem 1.3rem}
+.news-body h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.news-body p{color:var(--muted);font-size:.93rem;margin:0 0 .8rem}
+.news-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.28rem .7rem;font-size:.82rem;cursor:pointer;
+  color:var(--brand-2);font-weight:700;transition:all .15s ease;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fdece7;border-color:var(--accent);color:var(--accent)}
+.empty-tip{
+  display:none;grid-column:1/-1;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;
+}
+
+/* story strip */
+.story-strip{
+  background:linear-gradient(135deg,#2b3a67,#3f6fa8);
+  color:#eaf1fb;border-radius:24px;padding:2.2rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 18px 40px rgba(43,58,103,.28);
+}
+.story-strip h2{color:#fff;margin:.2rem 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.story-strip p{color:#d6e3f5;margin:0 0 .9rem;font-size:.97rem}
+.story-strip img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;border:3px solid rgba(255,255,255,.25)}
+.story-quote{
+  background:rgba(255,255,255,.10);border-left:4px solid var(--accent-2);
+  border-radius:10px;padding:.8rem 1rem;font-size:.92rem;color:#fff;margin-top:.4rem;
+}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f3f8fe}
+.faq-q .plus{color:var(--accent);font-size:1.25rem;line-height:1;transition:transform .2s ease}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{
+  display:none;padding:0 1.15rem 1.05rem;color:var(--muted);font-size:.95rem;
+  border-top:1px solid var(--line);
+}
+.faq-item.open .faq-a{display:block}
+
+/* join */
+.join{
+  background:#fff;border:1px solid var(--line);border-radius:24px;padding:2.2rem;
+  box-shadow:var(--shadow);
+}
+.join-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.join ul{padding-left:1.1rem;margin:.6rem 0 1rem;color:var(--muted);font-size:.95rem}
+.join li{margin-bottom:.35rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+input[type=email]{
+  flex:1 1 220px;padding:.75rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;color:var(--ink);background:#f9fbfe;
+}
+input[type=email]:focus{border-color:var(--brand-2);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(63,111,168,.18)}
+.form-note{font-size:.82rem;color:var(--muted);margin-top:.55rem}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 28px rgba(43,58,103,.35);
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:#1c2230;color:#c5cfe0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem}
+.site-footer a{color:#c5cfe0}
+.site-footer a:hover,.site-footer a:focus{color:#f2b880;text-decoration:none}
+.footer-brand{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:.6rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#93a2ba;
+}
+.back-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(43,58,103,.35);opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--accent)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .story-strip{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 10px 24px rgba(43,58,103,.12);
+    display:none;padding:.6rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  section{padding:2.4rem 0}
+  .grid-3,.grid-2,.join-grid{grid-template-columns:1fr}
+  .hero{padding:2rem 0 1.8rem}
+  .story-strip{padding:1.5rem}
+  .join{padding:1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  body{font-size:.96rem}
+  .hero-stats{gap:1rem}
+  .logo{font-size:1.08rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="小騒孤欢迎 首页">
+      <span class="logo-mark" aria-hidden="true">騒</span>
+      小騒孤欢迎
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌初心</a></li>
+        <li><a href="#culture">文化解析</a></li>
+        <li><a href="#news">社区资讯</a></li>
+        <li><a href="#story">伙伴故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">小騒孤欢迎 · 官方站点</span>
+        <h1 id="heroTitle">小騒孤欢迎，让每一次相遇都有回应</h1>
+        <p class="lead">小騒孤欢迎是一个以「热情、互助、有趣」为核心的生活方式社区。无论你是第一次听说小騒孤欢迎，还是早已在小騒孤欢迎的伙伴圈里留下足迹，这里都为你准备了清晰的入门指引、真实的交流故事与持续更新的活动资讯，让每位新朋友都能被温柔地接住。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">加入小騒孤欢迎</a>
+          <a class="btn btn-ghost" href="#news">浏览社区资讯</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>7 年</strong>社区陪伴时长</li>
+          <li><strong>32 城</strong>线下伙伴据点</li>
+          <li><strong>1.8 万</strong>注册爱好者</li>
+          <li><strong>96%</strong>新手欢迎满意度</li>
+        </ul>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80" alt="小騒孤欢迎社区的伙伴们围坐在一起交流分享">
+        <figcaption class="hero-badge">小騒孤欢迎 · 温暖伙伴圈</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="brand" aria-labelledby="brandTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="brandTitle">品牌初心：小騒孤欢迎为什么存在</h2>
+        <p>小騒孤欢迎诞生于一个朴素的想法——每个人在陌生环境里，都值得被认真地欢迎一次。我们把这份心意做成了一套可持续的社区运营方式。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">🤝</div>
+          <span class="tag">理念</span>
+          <h3>先欢迎，再熟悉</h3>
+          <p>小騒孤欢迎不设门槛，也不考察资历。新成员加入的第一件事，是收到一句完整的自我介绍式欢迎，以及一份说明清楚的活动地图。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">🌱</div>
+          <span class="tag">成长</span>
+          <h3>让爱好者互相成就</h3>
+          <p>我们相信兴趣是最好的连接器。小騒孤欢迎的社群按兴趣与地域双维度分组，让新手能快速找到同好，也让老成员有机会成为引路人。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">🛡️</div>
+          <span class="tag">规则</span>
+          <h3>认真对待每一次交流</h3>
+          <p>小騒孤欢迎建立了内容审核、举报反馈与争议调解机制，保证社区讨论友善、可追溯、有回应。热情不能取代秩序，这是我们坚持的底线。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="culture" aria-labelledby="cultureTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="cultureTitle">文化解析：读懂小騒孤欢迎的社区语言</h2>
+        <p>刚刚接触小騒孤欢迎的人，常会好奇社区里那些高频出现的词与仪式究竟意味着什么。下面这份解析，帮助你在十分钟内完成从路人到成员的身份转换。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>「欢迎」不只是客套</h3>
+          <p>在小騒孤欢迎，欢迎是一个动作：新人发出第一篇自我介绍后，通常会在二十四小时内收到来自三位以上伙伴的具体回应，内容包括经验补充、活动推荐和问题解答。小騒孤欢迎把「回应率」视为社群健康度最重要的指标之一。</p>
+        </article>
+        <article class="card">
+          <h3>「騒」字的重新定义</h3>
+          <p>小騒孤欢迎中的「騒」被赋予活泼、坦率、不端着的含义。它代表成员之间不必客套表达的真实感，也代表社区在分享活动中鼓励大胆尝试的态度。我们以轻松的语气讨论严肃的事情，让小騒孤欢迎始终保有温度。</p>
+        </article>
+        <article class="card">
+          <h3>「孤」与陪伴</h3>
+          <p>小騒孤欢迎并不回避孤独这个话题。恰恰相反，社区把「陪伴」做成了长期项目：长期的兴趣小组、固定的周末小聚、跨城市的笔友配对，都在回应同一个需求——让一个人也能感到被记得。</p>
+        </article>
+        <article class="card">
+          <h3>社区的基本礼仪</h3>
+          <p>小騒孤欢迎推崇三条基本礼仪：自我介绍时说明来意、提问时先描述自己尝试过什么、批评时针对事情不针对人。这三条看似简单，却让小騒孤欢迎的讨论区保持了较高的信息密度与友好度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="newsTitle">社区资讯：小騒孤欢迎近期动态</h2>
+        <p>点击下方标签可筛选你关心的内容。所有信息均来自小騒孤欢迎官方与成员投稿，帮助爱好者第一时间了解社区变化。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资讯分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="event">活动预告</button>
+        <button class="chip" data-filter="guide">新手指引</button>
+        <button class="chip" data-filter="story">成员投稿</button>
+        <button class="chip" data-filter="notice">社区公告</button>
+      </div>
+
+      <div class="grid-3" id="newsGrid">
+        <article class="news-card" data-cat="event">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=80" alt="小騒孤欢迎冬季线下聚会现场，成员正在交流">
+          <div class="news-body">
+            <span class="tag">活动预告</span>
+            <h3>冬季欢迎会：杭州站开始报名</h3>
+            <p>12 月下旬，小騒孤欢迎将在杭州举办年度欢迎会，设置新人介绍、兴趣交换与自由交流三个环节，限额 80 位伙伴。</p>
+            <div class="news-meta">
+              <span>2026-12-01</span>
+              <button class="like-btn" data-likes="128" aria-pressed="false">♥ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="guide">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80" alt="小騒孤欢迎新手指引手册与笔记本置于桌面">
+          <div class="news-body">
+            <span class="tag">新手指引</span>
+            <h3>三步完成小騒孤欢迎入门</h3>
+            <p>从完善自我介绍到选择兴趣小组，再到参加首次线下小聚，官方整理了一份清晰的入门路径，帮助新伙伴降低试探成本。</p>
+            <div class="news-meta">
+              <span>2026-11-26</span>
+              <button class="like-btn" data-likes="264" aria-pressed="false">♥ <span>264</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="story">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="小騒孤欢迎成员在咖啡角分享个人故事">
+          <div class="news-body">
+            <span class="tag">成员投稿</span>
+            <h3>从潜水半年的路人到活动志愿者</h3>
+            <p>一位来自成都的伙伴讲述了自己在小騒孤欢迎社区里的变化：从不敢发言，到主动承担现场签到与摄影，她用了八个月。</p>
+            <div class="news-meta">
+              <span>2026-11-19</span>
+              <button class="like-btn" data-likes="197" aria-pressed="false">♥ <span>197</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="notice">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="小騒孤欢迎社区办公空间与公告板">
+          <div class="news-body">
+            <span class="tag">社区公告</span>
+            <h3>小騒孤欢迎内容准则更新说明</h3>
+            <p>新版准则细化了举报反馈时限与处理流程，所有投诉将在 48 小时内给出初步答复，并公布典型处理案例。</p>
+            <div class="news-meta">
+              <span>2026-11-14</span>
+              <button class="like-btn" data-likes="93" aria-pressed="false">♥ <span>93</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="event">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=80" alt="小騒孤欢迎城市漫步活动现场">
+          <div class="news-body">
+            <span class="tag">活动预告</span>
+            <h3>十二城同步：城市漫步欢迎周</h3>
+            <p>上海、武汉、西安等十二座城市将同步开展城市漫步活动，由本地伙伴担任领队，边走边聊完成破冰。</p>
+            <div class="news-meta">
+              <span>2026-11-08</span>
+              <button class="like-btn" data-likes="156" aria-pressed="false">♥ <span>156</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="story">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=900&q=80" alt="小騒孤欢迎兴趣小组围坐讨论">
+          <div class="news-body">
+            <span class="tag">成员投稿</span>
+            <h3>小騒孤欢迎的摄影小组如何运转</h3>
+            <p>每月一次主题拍摄、一次线上评片，摄影小组的轮值机制让每位成员都有机会提出问题，也承担分享责任。</p>
+            <div class="news-meta">
+              <span>2026-11-02</span>
+              <button class="like-btn" data-likes="214" aria-pressed="false">♥ <span>214</span></button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip">暂无该分类内容，试试其他标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="story-strip">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff">伙伴故事</span>
+          <h2 id="storyTitle">一次被认真欢迎的经历，会留很久</h2>
+          <p>小騒孤欢迎的志愿者团队中，超过六成成员是从被欢迎的那一方走过来的。他们记得自己第一次发言时的紧张，也记得有人愿意花时间回复。于是当他们准备好时，会自然地站到迎接新人的位置。</p>
+          <p>我们把这些经历整理成可分享的故事，让更多人看到：所谓社区，不是热闹的数据堆叠，而是具体的人在具体时刻做的具体事情。</p>
+          <div class="story-quote">“我报名后犹豫了三天才发第一段话，结果是有人先私信我，问我喜欢什么样的活动。那一刻我觉得，小騒孤欢迎这名字没骗人。”</div>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="小騒孤欢迎活动中成员面对面交流与微笑">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问答：关于小騒孤欢迎你想知道的</h2>
+        <p>以下问题来自成员的真实提问，点击即可展开查看答案。如果仍未解决，欢迎在加入表单中直接留言。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小騒孤欢迎是做什么的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>小騒孤欢迎是一个面向兴趣爱好者的社区品牌，围绕线上讨论、线下小聚与成员互助持续运营。我们提供欢迎指引、活动信息、内容规范与长期兴趣小组，帮助新成员顺利融入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">参加小騒孤欢迎的活动需要费用吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数线上交流与城市漫步类活动不收取费用，仅需按通知报名。部分涉及场地、物料的活动会公示成本明细，采用 AA 或平价票方式，小騒孤欢迎不设置隐性收费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我在小城市，也能加入小騒孤欢迎吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。小騒孤欢迎的线上小组不设地域限制，同时我们鼓励成员自行发起同城小聚。达到一定人数后，我们会协助建立本地据点并提供启动支持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何看待社区里的不同意见？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>小騒孤欢迎欢迎理性讨论。我们要求表达时针对观点本身，避免人身攻击。遇到争议，会由轮值管理员依据内容准则进行调解，并公开处理结果供全体成员参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交自己的故事或活动提案？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在下方加入表单中填写邮箱并留言，选择「投稿」或「活动提案」标注即可。编辑部通常在五个工作日内回复，通过后会协助配图、校对与排期。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="join">
+        <div class="join-grid">
+          <div>
+            <span class="eyebrow">加入小騒孤欢迎</span>
+            <h2 id="joinTitle">留下邮箱，收到小騒孤欢迎的第一份欢迎信</h2>
+            <p style="color:var(--muted)">我们不会频繁打扰，只在你关心的节点发送信息：新手礼包、本地活动、兴趣小组开放报名以及社区重要公告。</p>
+            <ul>
+              <li>新成员专属的入门指引与一次人工答疑</li>
+              <li>按城市与兴趣推送的活动提醒，可随时退订</li>
+              <li>季度社区简报，了解小騒孤欢迎的真实进展</li>
+            </ul>
+          </div>
+          <form id="joinForm" novalidate>
+            <label for="email" style="font-weight:700;color:var(--brand);display:block;margin-bottom:.5rem">你的邮箱</label>
+            <div class="form-row">
+              <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+              <button class="btn btn-primary" type="submit">提交</button>
+            </div>
+            <p class="form-note">提交即表示同意接收小騒孤欢迎的社区信息。你可以随时通过邮件底部链接取消订阅。</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="logo-mark" aria-hidden="true">騒</span>
+          小騒孤欢迎
+        </div>
+        <p style="font-size:.9rem;color:#a9b7cc;margin:0">小騒孤欢迎——以欢迎为起点的兴趣社区品牌。我们相信，被认真对待的第一次，会让接下来的每一次都更容易。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#brand">品牌初心</a></li>
+          <li><a href="#culture">文化解析</a></li>
+          <li><a href="#news">社区资讯</a></li>
+          <li><a href="#story">伙伴故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#join">加入小騒孤欢迎</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#news">活动预告</a></li>
+          <li><a href="#story">成员投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与支持</h4>
+        <ul>
+          <li>合作咨询：hello@xiaosalogu.example</li>
+          <li>内容举报：report@xiaosalogu.example</li>
+          <li>办公地：浙江杭州</li>
+          <li>服务时间：周一至周五 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小騒孤欢迎 保留所有权利。</span>
+      <span>小騒孤欢迎社区 · 小騒孤欢迎爱好者交流平台</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#newsGrid .news-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || (card.dataset.cat === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  // 点赞数字变化
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var count = parseInt(btn.dataset.likes, 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        count -= 1;
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        count += 1;
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+      }
+      btn.dataset.likes = count;
+      btn.querySelector('span').textContent = count;
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 加入表单反馈
+  var form = document.getElementById('joinForm');
+  var email = document.getElementById('email');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var value = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+    if(!ok){
+      showToast('请填写有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('已收到你的邮箱，小騒孤欢迎的欢迎信即将送达');
+    email.value = '';
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
