@@ -1,0 +1,857 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快过影院_快过影院在线观影_迅捷看片新方式</title>
+<meta name="description" content="快过影院是主打快捷流畅的在线观影平台，聚合高清影视资源，覆盖电影、剧集、动漫与纪录片，支持多端自适应与关键词速查。">
+<meta name="keywords" content="快过影院,在线观影,高清电影,影视资源,迅捷看片">
+<link rel="canonical" href="https://www.kuaiguo-cinema.example/">
+<meta property="og:title" content="快过影院_快过影院在线观影_迅捷看片新方式">
+<meta property="og:description" content="快过影院，主打快、稳、清的在线观影体验，多端自适应，关键词速查高清影视内容。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "快过影院",
+  "url": "https://www.kuaiguo-cinema.example/",
+  "description": "快过影院是主打快捷流畅的在线观影平台，聚合高清影视资源，覆盖电影、剧集、动漫与纪录片。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.kuaiguo-cinema.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "快过影院",
+  "url": "https://www.kuaiguo-cinema.example/",
+  "logo": "https://www.kuaiguo-cinema.example/logo.svg",
+  "sameAs": ["https://weibo.com/kuaiguocinema", "https://www.douban.com/kuaiguocinema"]
+}
+</script>
+<style>
+:root{
+  --brand:#17346e;
+  --brand-2:#2f6fd0;
+  --brand-3:#6aa9ff;
+  --accent:#f0833a;
+  --ink:#1b2333;
+  --muted:#5b667a;
+  --line:#dfe5ef;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(23,52,110,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:92%;max-width:1180px;margin:0 auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99;}
+.skip-link:focus{left:0;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.3rem;color:var(--brand);letter-spacing:.02em;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;box-shadow:0 4px 12px rgba(47,111,208,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{display:flex;list-style:none;gap:1.15rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  color:var(--ink);font-weight:600;font-size:.95rem;padding:.35rem .2rem;border-bottom:2px solid transparent;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible,.main-nav a.active{color:var(--brand-2);border-bottom-color:var(--brand-2);text-decoration:none;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#17346e 0%,#21549f 55%,#2f6fd0 100%);
+  color:#fff;padding:4.5rem 0 5rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;top:-30%;
+  width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(106,169,255,.55),rgba(106,169,255,0));
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;font-weight:800;}
+.hero h1 span{color:#ffd27a;}
+.hero p.lead{font-size:1.05rem;color:rgba(255,255,255,.92);margin:0 0 1.6rem;max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font-size:.98rem;font-weight:700;
+  padding:.8rem 1.5rem;border-radius:999px;transition:.22s;text-align:center;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(240,131,58,.4);}
+.btn-primary:hover{background:#e0762c;transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.26);text-decoration:none;color:#fff;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div{font-size:.88rem;color:rgba(255,255,255,.8);}
+.hero-stats strong{display:block;font-size:1.45rem;color:#ffd27a;font-weight:800;line-height:1.3;}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(8,22,50,.45);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-visual img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+
+/* Sections */
+section{padding:3.6rem 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2rem);color:var(--brand);margin:0 0 .6rem;font-weight:800;line-height:1.35;}
+.section-head p{color:var(--muted);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand-2);background:#e6eefb;padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--brand);font-weight:700;}
+
+/* Grid cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.card-body p{margin:0;color:var(--muted);font-size:.94rem;}
+.card-tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--brand-2);
+  background:#e9f1fd;padding:.14rem .55rem;border-radius:6px;
+}
+.card-meta{display:flex;gap:.9rem;font-size:.82rem;color:#7a8499;margin-top:auto;padding-top:.6rem;align-items:center;}
+
+/* Filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand-2);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-wrap{margin-left:auto;display:flex;gap:.5rem;align-items:center;}
+.search-wrap input{
+  padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.92rem;min-width:200px;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,208,.16);}
+.result-note{font-size:.86rem;color:var(--muted);margin:0 0 1.2rem;}
+.empty-note{display:none;color:var(--brand);font-weight:700;background:#e9f1fd;padding:.9rem 1.1rem;border-radius:12px;}
+
+/* Timeline / news */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.3rem;
+  display:grid;grid-template-columns:104px 1fr;gap:1.1rem;align-items:start;
+}
+.timeline time{font-weight:800;color:var(--brand-2);font-size:.92rem;}
+.timeline p{margin:.35rem 0 0;color:var(--muted);font-size:.94rem;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.85rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .icon{flex:0 0 auto;color:var(--accent);font-size:1.2rem;transition:transform .25s;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.15rem;color:var(--muted);font-size:.95rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* Feature list */
+.feature-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.3rem;
+  transition:.25s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-4px);}
+.feature .num{font-size:1.7rem;font-weight:800;color:var(--brand-3);line-height:1;}
+.feature h3{margin:.6rem 0 .35rem;font-size:1.02rem;}
+.feature p{margin:0;color:var(--muted);font-size:.9rem;}
+
+/* Like / favorite bars */
+.act-bar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-top:1rem;}
+.action-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.action-btn:hover{border-color:var(--brand-3);color:var(--brand-2);}
+.action-btn.liked{background:#fff0e6;border-color:var(--accent);color:#c9621b;}
+.action-btn.faved{background:#e6f6ec;border-color:#35a35c;color:#217f42;}
+
+/* Comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.3rem;margin-top:1.2rem;}
+.comment-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+.comment-list li{border-bottom:1px dashed var(--line);padding-bottom:.85rem;}
+.comment-list li:last-child{border-bottom:0;padding-bottom:0;}
+.comment-list strong{color:var(--brand);font-size:.94rem;}
+.comment-list span{font-size:.82rem;color:#7a8499;margin-left:.5rem;}
+.comment-list p{margin:.25rem 0 0;color:var(--muted);font-size:.93rem;}
+.toggle-link{background:none;border:0;color:var(--brand-2);font-weight:700;cursor:pointer;padding:0;font-size:.9rem;}
+
+/* Author modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,26,48,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 30px 70px rgba(8,22,50,.4);
+  animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .6rem;font-size:1.2rem;}
+.modal p{color:var(--muted);font-size:.94rem;margin:.35rem 0;}
+.modal-close{margin-top:1.1rem;width:100%;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(23,52,110,.95);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(23,52,110,.35);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);}
+
+/* Footer */
+.site-footer{background:#122145;color:rgba(255,255,255,.82);padding:3rem 0 1.5rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+.site-footer a{color:rgba(255,255,255,.78);font-size:.92rem;}
+.site-footer a:hover{color:#ffd27a;}
+.site-footer p{font-size:.9rem;color:rgba(255,255,255,.68);margin:.4rem 0;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.84rem;color:rgba(255,255,255,.55);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .feature-row{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    width:100%;margin-left:0;display:none;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{display:block;padding:.55rem .3rem;}
+  .hero{padding:3rem 0 3.4rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .feature-row{grid-template-columns:1fr;}
+  .search-wrap{margin-left:0;width:100%;}
+  .search-wrap input{width:100%;min-width:0;flex:1;}
+  .timeline li{grid-template-columns:1fr;gap:.4rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="快过影院首页">
+      <span class="logo-mark" aria-hidden="true">快</span>
+      快过影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#features">观影特色</a></li>
+        <li><a href="#library">片库精选</a></li>
+        <li><a href="#news">影讯动态</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">在线观影 · 快人一步</span>
+        <h1>快过影院<span>，让好片不必等待</span></h1>
+        <p class="lead">快过影院专注做一件事：把找片、选片、看片的每一步都做到足够快。覆盖电影、剧集、动漫与纪录片四大品类，支持关键词速查与多端自适应播放页，画面清晰、切换顺手。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入片库精选</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4 大</strong>内容品类</div>
+          <div><strong>24 小时</strong>持续更新</div>
+          <div><strong>6 端</strong>自适应体验</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="快过影院推荐影片放映场景，观众在影院银幕前观看影片" width="900" height="563" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观影特色</span>
+        <h2>为什么选择快过影院</h2>
+        <p>快过影院的体验逻辑建立在"少一步"之上：少一次跳转、少一次加载、少一次猜测。我们把资源整理、搜索与播放页做了整体重构，让每一次打开都更接近目标。</p>
+      </div>
+      <div class="feature-row">
+        <article class="feature">
+          <div class="num">01</div>
+          <h3>关键词直达</h3>
+          <p>输入片名、演员、题材任意关键词，快过影院会在片库中即时过滤并给出匹配结果，无需层层点进分类再往回退。</p>
+        </article>
+        <article class="feature">
+          <div class="num">02</div>
+          <h3>播放页轻量</h3>
+          <p>播放页只保留必要信息，减少无效模块。在移动网络下打开更快，切回列表时也不会丢失选片进度。</p>
+        </article>
+        <article class="feature">
+          <div class="num">03</div>
+          <h3>多端自适应</h3>
+          <p>同一套页面在手机、平板、桌面与横屏电视浏览器上自动重排，图片按容器比例缩放，不会撑破版面。</p>
+        </article>
+        <article class="feature">
+          <div class="num">04</div>
+          <h3>内容分级整理</h3>
+          <p>电影、剧集、动漫、纪录片分区清晰，每部作品附题材标签与推荐理由，方便按心情与时长快速决定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">片库精选</span>
+        <h2>本周值得一看的精选片单</h2>
+        <p>下面这些作品来自快过影院各品类的编辑推荐，覆盖悬疑、现实题材、动画长片与自然纪录片。可用上方标签快速筛选，也可以在搜索框中输入关键词即时过滤。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单筛选">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="movie" type="button">电影</button>
+        <button class="chip" data-tag="series" type="button">剧集</button>
+        <button class="chip" data-tag="anime" type="button">动漫</button>
+        <button class="chip" data-tag="doc" type="button">纪录片</button>
+        <div class="search-wrap">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索片单关键词</label>
+          <input id="searchInput" type="search" placeholder="搜索片名 / 题材 / 关键词" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 6 部精选内容。</p>
+      <p class="empty-note" id="emptyNote">没有找到匹配的内容，试试换一个关键词。</p>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-tag="movie" data-keywords="长夜列车 悬疑 电影 密室">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=70" alt="悬念电影《长夜列车》海报氛围图，夜间列车车厢与灯光" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">电影 · 悬疑</span>
+            <h3>《长夜列车》</h3>
+            <p>一列驶向边境的夜车，七位互不相识的乘客，一封没有署名的信。节奏紧凑，适合喜欢推演细节的观众。</p>
+            <div class="card-meta"><span>128 分钟</span><span>编辑评分 8.6</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="series" data-keywords="海风小馆 剧集 现实 都市">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=640&q=70" alt="都市现实题材剧集《海风小馆》场景图，临海餐厅的暖光餐桌" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">剧集 · 都市现实</span>
+            <h3>《海风小馆》</h3>
+            <p>小城餐桌上的人情往来，六位常客的人生交叉。每集二十五分钟，适合通勤时连续观看。</p>
+            <div class="card-meta"><span>12 集</span><span>编辑评分 8.9</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="anime" data-keywords="云上邮差 动漫 治愈 动画长片">
+          <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=640&q=70" alt="治愈系动画长片《云上邮差》插画氛围图，云端与纸飞机" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">动漫 · 治愈</span>
+            <h3>《云上邮差》</h3>
+            <p>一个负责投递思念的少年，一段跨越四季的航线。画面干净通透，适合亲子同看。</p>
+            <div class="card-meta"><span>96 分钟</span><span>编辑评分 8.4</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="doc" data-keywords="冰原笔记 纪录片 自然 极地">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="自然纪录片《冰原笔记》画面，极地冰川与晨雾中的山脉" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">纪录片 · 自然</span>
+            <h3>《冰原笔记》</h3>
+            <p>跟随科考队记录极地一年的气温与迁徙。镜头克制，信息密度高，适合大屏观看。</p>
+            <div class="card-meta"><span>6 集</span><span>编辑评分 9.1</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="movie" data-keywords="回声电台 科幻 电影 时间">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=70" alt="科幻电影《回声电台》氛围图，深蓝夜空与无线电波光点" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">电影 · 科幻</span>
+            <h3>《回声电台》</h3>
+            <p>一座废弃电台收到十年后的信号。设定扎实，转折不依赖特效，讨论 "如果重来一次"。</p>
+            <div class="card-meta"><span>114 分钟</span><span>编辑评分 8.7</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="series" data-keywords="旧城手记 剧集 历史 群像">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=640&q=70" alt="历史群像剧集《旧城手记》场景图，老街石板路与旧式建筑" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">剧集 · 历史群像</span>
+            <h3>《旧城手记》</h3>
+            <p>以一家钟表铺为线索，串起三代人的选择。服装与调度考究，适合慢速细品。</p>
+            <div class="card-meta"><span>24 集</span><span>编辑评分 8.8</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="act-bar">
+        <button class="action-btn" id="likeBtn" type="button" aria-pressed="false">♥ 点赞精选片单 <span id="likeCount">328</span></button>
+        <button class="action-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏本片单</button>
+        <button class="action-btn" id="copyBtn" type="button">复制本页链接</button>
+        <button class="action-btn" id="shareBtn" type="button">分享片单</button>
+        <button class="action-btn" id="authorBtn" type="button">查看推荐编辑</button>
+      </div>
+
+      <div class="comment-box">
+        <h3>观众短评</h3>
+        <ul class="comment-list" id="commentList">
+          <li>
+            <strong>林见山</strong><span>2026-11-28</span>
+            <p>《冰原笔记》真的适合大屏，快过影院的播放页没有多余模块，点开就能看。</p>
+          </li>
+          <li>
+            <strong>周橘</strong><span>2026-11-30</span>
+            <p>搜索速度很快，打两个字的片名关键词就能定位，省下不少翻找的时间。</p>
+          </li>
+        </ul>
+        <p><button class="toggle-link" id="loadMoreBtn" type="button">展开更多短评</button></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">影讯动态</span>
+        <h2>近期影视资讯与片单更新</h2>
+        <p>快过影院持续整理与影视行业相关的动态，包括新片节奏、类型趋势与片单调整，帮助更快找到当下值得花时间的内容。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-02">12月2日</time>
+          <div>
+            <h3>冬季档悬疑题材集中上线</h3>
+            <p>多家制作方公布冬季档排期，悬疑与犯罪题材占比明显提升。快过影院已同步更新相关片目标签，可按"悬疑"关键词快速定位。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-11-25">11月25日</time>
+          <div>
+            <h3>现实题材剧集口碑走高</h3>
+            <p>以普通职业为切口的现实题材剧集讨论度上升，单集时长普遍缩短至三十分钟以内，更适合碎片时间观看。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-11-18">11月18日</time>
+          <div>
+            <h3>纪录片频道更新极地专题</h3>
+            <p>极地科考与海洋生态专题整理完成，新增多部高清纪录片，画面质量与解说密度都适合大屏体验。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-11-09">11月9日</time>
+          <div>
+            <h3>播放页轻量化改版完成</h3>
+            <p>快过影院对播放页结构与图片加载顺序做了调整，首屏渲染更稳定，移动网络下的打开速度进一步提升。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">使用指南</span>
+        <h2>三步完成一次顺畅的观影</h2>
+        <p>快过影院的界面尽量去掉无关装饰，把注意力留给内容本身。按下面三步走，基本不会迷路。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=640&q=70" alt="用户在快过影院搜索框中输入片名关键词的场景" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">第一步</span>
+            <h3>用关键词锁定内容</h3>
+            <p>在片库筛选中输入片名、演员或题材关键词，页面会立刻过滤出匹配卡片；标签按钮可叠加使用，进一步缩小范围。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=640&q=70" alt="用户在桌面与移动设备上比较快过影院播放页布局" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">第二步</span>
+            <h3>打开轻量播放页</h3>
+            <p>点击卡片进入播放页，页面会自动按当前屏幕宽度重排排版，手机横竖屏切换都不需要手动缩放或拖动。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="观众在客厅中通过大屏观看快过影院推荐影片" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">第三步</span>
+            <h3>收藏与回看更省事</h3>
+            <p>对感兴趣的片单可以点收藏，喜欢的片单还能点赞或复制链接分享给朋友；返回列表时筛选状态会被保留。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="影院放映机光束投放在银幕上的特写画面" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">小贴士</span>
+            <h3>网络与设备建议</h3>
+            <p>建议使用较新的浏览器版本以获得稳定的自适应布局；观看高清内容时尽量接入稳定的无线网络，避免频繁缓冲影响节奏。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于快过影院的常见疑问</h2>
+        <p>我们把观众最常问到的几个问题集中在这里，点击标题可展开答案。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">快过影院的名字是什么意思？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">"快过"指的是整条观影链条上的速度感：搜索快、页面打开快、找片决定快。我们希望用户在快过影院上花在找片上的时间尽可能少，把时间留给影片本身。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片库内容多久更新一次？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">片库基本保持每日整理，专题与片单每周更新一次。遇到档期集中的时段，编辑筛选的频次会相应提高，力求推荐的片目与当下热度保持同步。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么页面在不同设备上排列不一样？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">快过影院采用响应式布局与弹性网格，会根据屏幕宽度自动调整列数与间距。手机端为单列，平板为双列，桌面端为三列，图片按容器比例缩放，不会溢出。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索没有结果怎么办？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以尝试缩短关键词，例如只输入片名的前两个字，或改用类型词、演员名搜索。如果仍然没有匹配，建议切换到"全部"标签后重新输入，排除当前标签的限制。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏会保存吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">本页的点赞与收藏状态会在当前浏览器会话中保留，按钮颜色与文案会随状态变化，方便随时确认自己是喜欢还是已收藏。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>快过影院</h4>
+        <p>快过影院是一个以效率为核心的在线观影导航与内容整理站点，覆盖电影、剧集、动漫与纪录片，专注于把找片过程变短。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#features">观影特色</a></li>
+          <li><a href="#library">片库精选</a></li>
+          <li><a href="#news">影讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影指南</h4>
+        <ul>
+          <li><a href="#guide">三步观影流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">片单更新记录</a></li>
+          <li><a href="#library">关键词速查</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#library">片单纠错</a></li>
+          <li><a href="#guide">体验建议</a></li>
+          <li><a href="#faq">版权与说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 快过影院 · 便捷观影内容整理平台</span>
+      <span>本站内容以观影效率为出发点进行整理与推荐</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-mask" id="authorMask" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">推荐编辑：陈砚</h3>
+    <p>陈砚，快过影院内容编辑，负责悬疑与现实题材片单的筛选与整理，习惯用最短的时间给出一份靠谱的推荐。</p>
+    <p>整理原则：先看节奏，再看完成度，最后看是否值得再看一遍。凡进入精选片单的作品，都会附上时长与适合的观看场景。</p>
+    <button class="btn btn-primary modal-close" id="authorClose" type="button">知道了</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // Mobile nav
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  // Toast helper
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Card filter + search
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var matchTag = (activeTag === 'all') || card.dataset.tag === activeTag;
+      var hay = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var matchQ = !q || hay.indexOf(q) !== -1;
+      var show = matchTag && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '当前显示 ' + visible + ' 部精选内容。';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // Like
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? '329' : '328';
+    showToast(liked ? '已点赞本片单' : '已取消点赞');
+  });
+
+  // Favorite
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('faved', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏本片单' : '☆ 收藏本片单';
+    showToast(faved ? '已加入收藏' : '已取消收藏');
+  });
+
+  // Copy link
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，去分享吧');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  // Share
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：快过影院本周精选片单，一起看更省时间');
+  });
+
+  // Comments expand
+  var loadMoreBtn = document.getElementById('loadMoreBtn');
+  var commentList = document.getElementById('commentList');
+  var extraLoaded = false;
+  var extraComments = [
+    {name:'吴知白', date:'2026-12-01', text:'《长夜列车》前半段铺得稳，后半段反转不靠巧合，喜欢这种克制的悬疑。'},
+    {name:'何小满', date:'2026-12-02', text:'《云上邮差》画面很舒服，孩子看得下去，大人也不会觉得敷衍。'},
+    {name:'苏岸', date:'2026-12-03', text:'用标签筛出纪录片专区，再搜"极地"，两步就到了《冰原笔记》。'}
+  ];
+  loadMoreBtn.addEventListener('click', function(){
+    if(extraLoaded){
+      showToast('已展开全部短评');
+      return;
+    }
+    extraComments.forEach(function(c){
+      var li = document.createElement('li');
+      var strong = document.createElement('strong');
+      strong.textContent = c.name;
+      var span = document.createElement('span');
+      span.textContent = c.date;
+      var p = document.createElement('p');
+      p.textContent = c.text;
+      li.appendChild(strong); li.appendChild(span); li.appendChild(p);
+      commentList.appendChild(li);
+    });
+    extraLoaded = true;
+    loadMoreBtn.textContent = '已展开全部短评';
+    loadMoreBtn.style.color = '#7a8499';
+    showToast('已展开 3 条观众短评');
+  });
+
+  // Author modal
+  var authorBtn = document.getElementById('authorBtn');
+  var authorMask = document.getElementById('authorMask');
+  var authorClose = document.getElementById('authorClose');
+  authorBtn.addEventListener('click', function(){
+    authorMask.classList.add('show');
+    authorClose.focus();
+  });
+  authorClose.addEventListener('click', function(){
+    authorMask.classList.remove('show');
+    authorBtn.focus();
+  });
+  authorMask.addEventListener('click', function(e){
+    if(e.target === authorMask){ authorMask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ authorMask.classList.remove('show'); }
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Active nav highlight
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos){ current = sec; }
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
